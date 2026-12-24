@@ -2,109 +2,136 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>下载 Rem Blue Fantasy — GT2 46mm 表盘</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>下载 Rem Blue Fantasy — 华为 Watch GT2 46mm 表盘</title>
 <style>
   :root { color-scheme: dark; }
-  body { margin: 0; padding: 24px 16px 48px; background: radial-gradient(circle at 50% 0%, #17356e, #071226 55%, #02060f); color: #eaf6ff; font-family: -apple-system, "Segoe UI", Roboto, "Microsoft YaHei", sans-serif; line-height: 1.65; }
-  .card { max-width: 620px; margin: 0 auto; background: rgba(8, 24, 62, .78); border: 1px solid rgba(150, 220, 255, .38); border-radius: 20px; padding: 22px 20px; box-shadow: 0 18px 60px rgba(0, 0, 0, .35); }
-  h1 { font-size: 21px; margin: 0 0 6px; color: #fff; }
-  .sub { color: #a9dcff; font-size: 14px; margin-bottom: 18px; }
-  .btn { display: block; width: 100%; box-sizing: border-box; text-align: center; border: 0; border-radius: 14px; padding: 15px 16px; font-size: 17px; font-weight: 700; color: #06142e; background: linear-gradient(135deg, #bff0ff, #7cc8ff 55%, #b9a2ff); text-decoration: none; cursor: pointer; }
-  .btn[disabled] { opacity: .55; cursor: wait; }
-  .btn.secondary { margin-top: 10px; background: rgba(170, 225, 255, .14); color: #dff4ff; border: 1px solid rgba(160, 225, 255, .45); font-size: 15px; font-weight: 600; }
-  .status { min-height: 26px; margin: 14px 0 4px; font-size: 14px; color: #c6ecff; }
-  .warn { background: rgba(255, 180, 80, .12); border: 1px solid rgba(255, 190, 100, .35); border-radius: 12px; padding: 10px 12px; font-size: 13px; color: #ffe3b8; margin-top: 16px; }
-  .hash { word-break: break-all; font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: #9dd9ff; background: rgba(0, 8, 26, .55); padding: 10px 12px; border-radius: 10px; margin-top: 10px; }
-  ol { padding-left: 22px; margin: 8px 0 0; }
-  li { margin: 5px 0; }
-  a { color: #9fe0ff; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif; background:radial-gradient(circle at 50% 0%,#183b78 0%,#09162f 45%,#030712 100%); color:#eaf6ff; min-height:100vh; }
+  main { max-width:560px; margin:0 auto; padding:24px 18px 48px; }
+  h1 { font-size:22px; line-height:1.35; margin:8px 0 4px; text-align:center; letter-spacing:.5px; }
+  .sub { text-align:center; color:#a9d8ff; font-size:13px; margin-bottom:18px; }
+  .card { background:rgba(8,24,64,.72); border:1px solid rgba(160,225,255,.4); border-radius:18px; padding:18px 16px; margin:14px 0; box-shadow:0 10px 30px rgba(0,10,35,.35); }
+  .warn { border-color:rgba(255,196,120,.55); background:rgba(60,38,12,.45); color:#ffe2b8; font-size:13px; line-height:1.6; }
+  .meta { font-size:13px; line-height:1.7; color:#c7e7ff; word-break:break-all; }
+  .meta code { color:#fff; background:rgba(0,0,0,.28); padding:1px 4px; border-radius:4px; }
+  button.big { display:block; width:100%; border:0; border-radius:14px; padding:15px 16px; font-size:17px; font-weight:700; color:#062045; background:linear-gradient(180deg,#e9fbff,#8ad8ff); box-shadow:0 8px 22px rgba(70,190,255,.35); cursor:pointer; margin:12px 0 6px; }
+  button.big:disabled { opacity:.6; cursor:wait; }
+  button.ghost { display:inline-block; border:1px solid rgba(165,225,255,.5); background:rgba(9,28,74,.6); color:#dff4ff; border-radius:10px; padding:9px 12px; font-size:13px; cursor:pointer; margin:4px 6px 4px 0; }
+  #status { min-height:22px; font-size:13px; color:#bfeaff; margin-top:8px; }
+  .progress { height:8px; background:rgba(255,255,255,.12); border-radius:99px; overflow:hidden; margin-top:8px; }
+  .progress > i { display:block; height:100%; width:0%; background:linear-gradient(90deg,#5fe5ff,#b58cff); transition:width .15s; }
+  .preview-wrap { text-align:center; }
+  #preview { width:100%; max-width:454px; height:auto; border-radius:50%; display:none; box-shadow:0 0 36px rgba(80,180,255,.35); }
+  .hint { font-size:12px; color:#9fc9e8; line-height:1.7; }
+  h2 { font-size:15px; margin:0 0 8px; color:#cfefff; }
+  a { color:#8edcff; }
+  ul { margin:6px 0 0 18px; padding:0; font-size:13px; line-height:1.8; color:#c7e7ff; }
 </style>
 </head>
 <body>
-  <main class="card">
-    <h1>Rem Blue Fantasy — GT2 46mm 表盘</h1>
-    <div class="sub">华为 Watch GT2 46mm（HWHD02 · 454×454）· 点击后自动合并并下载 HWT</div>
-    <button id="go" class="btn" type="button">下载 Rem_Blue_Fantasy_GT2_46mm.hwt</button>
-    <a id="fallback" class="btn secondary" style="display:none" download="Rem_Blue_Fantasy_GT2_46mm.hwt" href="#">保存已合并的 HWT（备用按钮）</a>
-    <div id="status" class="status">准备就绪：共 8 个分片，合并后 508,431 字节。</div>
-    <div class="hash">SHA256：232B1C85FF8BF805A3BAA0C519D48A8C287845DAEA95FB9A9524609D3E87AF38</div>
-    <div class="warn">
-      <b>安装前必读</b>
-      <ol>
-        <li>仅适用于 <b>GT2 46mm</b>；严禁用于 GT2 42mm（HWHD01 / 390×390）或其他分辨率。</li>
-        <li>下载后文件名应为 <code>Rem_Blue_Fantasy_GT2_46mm.hwt</code>，<b>不要解压、不要改名</b>。</li>
-        <li>推荐用 Android 上的 <b>Gadgetbridge → File Installer（文件安装器）</b> 安装；Huawei Health 本地表盘入口因版本/地区而异。</li>
-        <li>本表盘尚未在实体 GT2 46mm 上验证安装、显示与实时数据刷新。</li>
-      </ol>
+<main>
+  <h1>雷姆·蓝梦<br>Rem Blue Fantasy</h1>
+  <div class="sub">Huawei Watch GT2 46mm ｜ HWHD02 ｜ 454×454 圆形屏</div>
+
+  <div class="card warn">
+    <b>仅限华为 Watch GT2 46mm。</b>严禁安装到 GT2 42mm（HWHD01，390×390）或其他分辨率。
+    本表盘尚未经过 GT2 46mm 真机验证；格式校验 40 项通过、2 项警告（未真机验证、天气未实现）。
+  </div>
+
+  <div class="card">
+    <button class="big" id="dl">下载 Rem_Blue_Fantasy_GT2_46mm.hwt（497 KB）</button>
+    <div class="progress"><i id="bar"></i></div>
+    <div id="status">点击按钮后，本页面会在手机浏览器中自动合并并校验文件，然后保存为 .hwt。</div>
+    <div class="meta" style="margin-top:12px">
+      文件名：<code>Rem_Blue_Fantasy_GT2_46mm.hwt</code><br>
+      大小：<code>508431</code> 字节<br>
+      SHA256：<code>232B1C85FF8BF805A3BAA0C519D48A8C287845DAEA95FB9A9524609D3E87AF38</code>
     </div>
-  </main>
+  </div>
+
+  <div class="card">
+    <h2>手机上怎么安装</h2>
+    <ul>
+      <li>下载得到 <code>Rem_Blue_Fantasy_GT2_46mm.hwt</code> 后，<b>不要解压、不要改名</b>。</li>
+      <li>推荐：打开 <b>Gadgetbridge → File Installer / 安装器</b>，选择该 .hwt 安装。</li>
+      <li>备选：Huawei Health 本地表盘入口（不同版本/地区入口不同，未在 GT2 46mm 验证）。</li>
+      <li>安装后到手表表盘列表选择 <b>Rem Blue Fantasy / 雷姆·蓝梦</b>。</li>
+    </ul>
+  </div>
+
+  <div class="card preview-wrap">
+    <h2>表盘预览</h2>
+    <button class="ghost" id="loadPreview">加载预览图</button>
+    <img id="preview" alt="Rem Blue Fantasy 表盘预览">
+    <div class="hint" id="previewStatus"></div>
+  </div>
+
+  <div class="card hint">
+    技术说明：由于当前构建网络对单次上传体积有限制，HWT 被拆成 8 个 64KB 片段存放在本仓库
+    <a href="https://github.com/NonameAllen/rem-blue-fantasy-gt2-46mm/tree/main/release/parts">release/parts</a>。点击上方下载按钮时，浏览器会从本站读取片段、
+    拼接成完整 HWT，并用 SHA-256 校验后再保存；你不需要手动拼接。<br>
+    如果手机浏览器没有自动开始下载，请换用 Chrome / Edge，或把本页链接发到电脑上打开。
+    校验值也可在 <a href="https://raw.githubusercontent.com/NonameAllen/rem-blue-fantasy-gt2-46mm/main/release/SHA256SUMS.txt">SHA256SUMS.txt</a> 查看。
+  </div>
+</main>
 <script>
-(function () {
-  var PARTS = ['part-00.bin','part-01.bin','part-02.bin','part-03.bin','part-04.bin','part-05.bin','part-06.bin','part-07.bin'];
-  var EXPECT_SIZE = 508431;
-  var EXPECT_SHA = '232B1C85FF8BF805A3BAA0C519D48A8C287845DAEA95FB9A9524609D3E87AF38';
-  var NAME = 'Rem_Blue_Fantasy_GT2_46mm.hwt';
-  var go = document.getElementById('go');
-  var fallback = document.getElementById('fallback');
-  var status = document.getElementById('status');
-  var blobUrl = null;
-
-  function toHex(buf) {
-    var b = new Uint8Array(buf), s = '';
-    for (var i = 0; i < b.length; i++) s += ('0' + b[i].toString(16)).slice(-2);
-    return s.toUpperCase();
+const SPECS = {"hwt":{"name":"Rem_Blue_Fantasy_GT2_46mm.hwt","size":508431,"sha256":"232B1C85FF8BF805A3BAA0C519D48A8C287845DAEA95FB9A9524609D3E87AF38","parts":["part-00.bin","part-01.bin","part-02.bin","part-03.bin","part-04.bin","part-05.bin","part-06.bin","part-07.bin"]},"preview":{"name":"preview.png","size":932393,"sha256":"5AAE70BF717C0AE8F45503DDAA6412221138B03AFCAB76DECB46118DEB271A69","parts":["preview-part-00.bin","preview-part-01.bin","preview-part-02.bin","preview-part-03.bin","preview-part-04.bin","preview-part-05.bin","preview-part-06.bin","preview-part-07.bin","preview-part-08.bin","preview-part-09.bin","preview-part-10.bin","preview-part-11.bin","preview-part-12.bin","preview-part-13.bin","preview-part-14.bin"]},"preview454":{"name":"preview_454.png","size":242653,"sha256":"F080ADDA5C04B035533385ADC28D06421ED8F971EBC6450704E302BAB625C77D","parts":["preview454-part-00.bin","preview454-part-01.bin","preview454-part-02.bin","preview454-part-03.bin"]}};
+const $ = (id) => document.getElementById(id);
+const hex = (buf) => [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('').toUpperCase();
+async function fetchParts(parts, onProgress) {
+  const chunks = [];
+  let done = 0;
+  for (const name of parts) {
+    const res = await fetch('./release/parts/' + name, { cache: 'force-cache' });
+    if (!res.ok) throw new Error('下载片段失败: ' + name + ' (' + res.status + ')');
+    const ab = await res.arrayBuffer();
+    chunks.push(new Uint8Array(ab));
+    done++;
+    if (onProgress) onProgress(done / parts.length);
   }
-
-  function save(blob) {
-    if (blobUrl) URL.revokeObjectURL(blobUrl);
-    blobUrl = URL.createObjectURL(blob);
-    fallback.href = blobUrl;
-    fallback.style.display = 'block';
-    var a = document.createElement('a');
-    a.href = blobUrl;
-    a.download = NAME;
-    a.rel = 'noopener';
-    document.body.appendChild(a);
-    a.click();
-    setTimeout(function () { if (a.parentNode) a.parentNode.removeChild(a); }, 1500);
+  const total = chunks.reduce((n, c) => n + c.length, 0);
+  const out = new Uint8Array(total);
+  let off = 0;
+  for (const c of chunks) { out.set(c, off); off += c.length; }
+  return out;
+}
+async function buildBlob(spec, onProgress) {
+  const bytes = await fetchParts(spec.parts, onProgress);
+  if (bytes.length !== spec.size) throw new Error('合并后大小不符: ' + bytes.length + ' != ' + spec.size);
+  if (window.crypto && crypto.subtle) {
+    const digest = await crypto.subtle.digest('SHA-256', bytes);
+    const got = hex(digest);
+    if (got !== spec.sha256) throw new Error('SHA256 校验失败: ' + got);
   }
-
-  go.addEventListener('click', async function () {
-    go.disabled = true;
-    status.textContent = '正在下载分片 0 / ' + PARTS.length + '…';
-    try {
-      var chunks = [];
-      for (var i = 0; i < PARTS.length; i++) {
-        var url = 'release/parts/' + PARTS[i] + '?v=1';
-        var res = await fetch(url, { cache: 'no-store' });
-        if (!res.ok) throw new Error('分片 ' + PARTS[i] + ' 下载失败（HTTP ' + res.status + '）');
-        var ab = await res.arrayBuffer();
-        chunks.push(new Uint8Array(ab));
-        status.textContent = '正在下载分片 ' + (i + 1) + ' / ' + PARTS.length + '…';
-      }
-      var total = 0;
-      for (var k = 0; k < chunks.length; k++) total += chunks[k].length;
-      var all = new Uint8Array(total), off = 0;
-      for (var j = 0; j < chunks.length; j++) { all.set(chunks[j], off); off += chunks[j].length; }
-      if (total !== EXPECT_SIZE) throw new Error('合并大小不符：' + total + '，期望 ' + EXPECT_SIZE);
-      if (window.crypto && crypto.subtle) {
-        status.textContent = '正在校验 SHA256…';
-        var digest = await crypto.subtle.digest('SHA-256', all);
-        var got = toHex(digest);
-        if (got !== EXPECT_SHA) throw new Error('SHA256 校验失败：' + got);
-      }
-      var blob = new Blob([all], { type: 'application/octet-stream' });
-      save(blob);
-      status.textContent = '已合并并校验通过（' + total + ' 字节），下载已开始。若没有自动保存，请点上方备用按钮。';
-    } catch (err) {
-      status.textContent = '下载/合并失败：' + (err && err.message ? err.message : err) + '。请检查网络后重试。';
-      fallback.style.display = 'none';
-    } finally {
-      go.disabled = false;
-    }
-  });
-})();
+  return new Blob([bytes], { type: 'application/octet-stream' });
+}
+$('dl').addEventListener('click', async () => {
+  const btn = $('dl'), status = $('status'), bar = $('bar');
+  btn.disabled = true; bar.style.width = '0%'; status.textContent = '正在读取片段…';
+  try {
+    const blob = await buildBlob(SPECS.hwt, (p) => { bar.style.width = Math.round(p * 100) + '%'; status.textContent = '正在读取并校验… ' + Math.round(p * 100) + '%'; });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url; a.download = SPECS.hwt.name; a.rel = 'noopener';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
+    status.textContent = '已生成并校验 ' + SPECS.hwt.name + '（' + SPECS.hwt.size + ' 字节）。请在浏览器“下载”中查看。';
+  } catch (e) {
+    status.textContent = '下载失败：' + (e && e.message ? e.message : e) + '。请刷新页面或换用 Chrome/Edge 重试。';
+  } finally { btn.disabled = false; }
+});
+async function loadPreview(spec, imgId, statusId) {
+  const img = $(imgId), st = $(statusId);
+  if (img.dataset.loaded) return;
+  st.textContent = '正在加载预览…';
+  try {
+    const blob = await buildBlob(spec);
+    img.src = URL.createObjectURL(blob); img.style.display = 'block'; img.dataset.loaded = '1';
+    st.textContent = '';
+  } catch (e) { st.textContent = '预览加载失败：' + (e && e.message ? e.message : e); }
+}
+$('loadPreview').addEventListener('click', () => loadPreview(SPECS.preview454, 'preview', 'previewStatus'));
 </script>
 </body>
 </html>
