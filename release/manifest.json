@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "project": "Rem Blue Fantasy - Huawei Watch GT2 46mm watch face",
+  "version": "1.0.0",
+  "device": {
+    "name": "Huawei Watch GT2 46mm",
+    "code": "HWHD02",
+    "width": 454,
+    "height": 454,
+    "round": true,
+    "firmware_face_version": "2.5.1",
+    "face_title": "Rem Blue Fantasy",
+    "face_title_cn": "雷姆·蓝梦"
+  },
+  "screen": {
+    "code": "HWHD02",
+    "width": 454,
+    "height": 454,
+    "round": true
+  },
+  "artifact": {
+    "name": "Rem_Blue_Fantasy_GT2_46mm.hwt",
+    "size": 508431,
+    "sha256": "232B1C85FF8BF805A3BAA0C519D48A8C287845DAEA95FB9A9524609D3E87AF38"
+  },
+  "preview": {
+    "name": "preview.png",
+    "size": 932393,
+    "sha256": "5AAE70BF717C0AE8F45503DDAA6412221138B03AFCAB76DECB46118DEB271A69",
+    "width": 960,
+    "height": 960
+  },
+  "files": [
+    {
+      "name": "Rem_Blue_Fantasy_GT2_46mm.hwt",
+      "size": 508431,
+      "sha256": "232B1C85FF8BF805A3BAA0C519D48A8C287845DAEA95FB9A9524609D3E87AF38",
+      "download_url": "https://nonameallen.github.io/rem-blue-fantasy-gt2-46mm/download.html"
+    },
+    {
+      "name": "preview.png",
+      "size": 932393,
+      "sha256": "5AAE70BF717C0AE8F45503DDAA6412221138B03AFCAB76DECB46118DEB271A69",
+      "download_url": "https://nonameallen.github.io/rem-blue-fantasy-gt2-46mm/download.html#preview"
+    },
+    {
+      "name": "preview_454.png",
+      "size": 242653,
+      "sha256": "F080ADDA5C04B035533385ADC28D06421ED8F971EBC6450704E302BAB625C77D",
+      "download_url": "https://nonameallen.github.io/rem-blue-fantasy-gt2-46mm/download.html#preview"
+    },
+    {
+      "name": "README.md",
+      "size": 9523,
+      "sha256": "93F73BA2F80F34EECED826FD7F6B0E395981AD59591DF957F13B468E185005E6",
+      "download_url": "https://raw.githubusercontent.com/NonameAllen/rem-blue-fantasy-gt2-46mm/main/release/README.md"
+    }
+  ],
+  "download_url": "https://nonameallen.github.io/rem-blue-fantasy-gt2-46mm/download.html",
+  "release_url": "https://github.com/NonameAllen/rem-blue-fantasy-gt2-46mm/releases/tag/v1.0.0",
+  "published": true,
+  "publish_status": "published_github_repository",
+  "sha256sums_file": "SHA256SUMS.txt",
+  "hardware_validated": false,
+  "weather_supported": false,
+  "aod_included": false,
+  "built_at": "2026-12-24T11:14:49.738Z",
+  "verification": {
+    "result": "PASS_WITH_WARNINGS_FORMAT_ONLY",
+    "passed": 40,
+    "warnings": 2,
+    "failed": 0,
+    "report": "docs/COMPATIBILITY_REPORT.md"
+  },
+  "upload": {
+    "script": "scripts/publish.js",
+    "required_env": [
+      "GITHUB_TOKEN"
+    ],
+    "note": "未上传，无云端凭据；运行脚本后才会产生稳定 HTTPS 地址"
+  },
+  "published_at": "2026-12-24T11:43:45.110Z",
+  "repository_url": "https://github.com/NonameAllen/rem-blue-fantasy-gt2-46mm",
+  "download_page_url": "https://nonameallen.github.io/rem-blue-fantasy-gt2-46mm/download.html",
+  "repository_download_url": "https://nonameallen.github.io/rem-blue-fantasy-gt2-46mm/download.html",
+  "hwt_storage": {
+    "mode": "browser_assembled_chunks",
+    "parts_dir": "release/parts/",
+    "parts": [
+      "part-00.bin",
+      "part-01.bin",
+      "part-02.bin",
+      "part-03.bin",
+      "part-04.bin",
+      "part-05.bin",
+      "part-06.bin",
+      "part-07.bin"
+    ],
+    "chunk_size": 65536,
+    "total_size": 508431,
+    "sha256": "232B1C85FF8BF805A3BAA0C519D48A8C287845DAEA95FB9A9524609D3E87AF38",
+    "note": "Network proxy limits single upload bodies; the download page fetches these chunks and assembles/verifies the HWT in the browser."
+  }
+}
