@@ -7,9 +7,9 @@
 
 **用 Android 手机浏览器打开下载页面：**
 
-### https://nonameallen.github.io/rem-blue-fantasy-gt2-46mm/download.html
+### https://nonameallen.github.io/rem-blue-fantasy-gt2-46mm/download.html?v=F2B3E496
 
-打开后点击页面上的「下载 Rem_Blue_Fantasy_GT2_46mm.hwt」按钮；页面会自动合并并校验文件，保存为 `Rem_Blue_Fantasy_GT2_46mm.hwt`（508,431 字节）。
+打开后点击页面上的「下载 Rem_Blue_Fantasy_GT2_46mm.hwt」按钮；页面会自动合并并校验文件，保存为 `Rem_Blue_Fantasy_GT2_46mm.hwt`（515454 字节）。如果之前打开过旧页面，请直接使用带 `?v=` 的完整链接，避免浏览器缓存旧片段。
 
 - 备用入口（若 GitHub Pages 尚未生效）：https://raw.githack.com/NonameAllen/rem-blue-fantasy-gt2-46mm/main/download.html
 - GitHub 仓库：https://github.com/NonameAllen/rem-blue-fantasy-gt2-46mm
