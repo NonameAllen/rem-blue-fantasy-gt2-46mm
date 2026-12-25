@@ -42,13 +42,13 @@
   </div>
 
   <div class="card">
-    <button class="big" id="dl">下载 Rem_Blue_Fantasy_GT2_46mm.hwt（503 KB）</button>
+    <button class="big" id="dl">下载 Rem_Blue_Fantasy_GT2_46mm.hwt（508 KB）</button>
     <div class="progress"><i id="bar"></i></div>
     <div id="status">点击按钮后，本页面会在手机浏览器中自动合并并校验文件，然后保存为 .hwt。</div>
     <div class="meta" style="margin-top:12px">
       文件名：<code>Rem_Blue_Fantasy_GT2_46mm.hwt</code><br>
-      大小：<code>515454</code> 字节<br>
-      SHA256：<code>F2B3E496CBDAA68E3E3DE9E6F4BF24CAB2929CBE90C1C2EE4B21789BB55BF37B</code>
+      大小：<code>519825</code> 字节<br>
+      SHA256：<code>687E8B8E08DCBED509ADF0F45CB448CF916223D6CFCA22D2409B21239E469D75</code>
     </div>
   </div>
 
@@ -78,7 +78,7 @@
   </div>
 </main>
 <script>
-const SPECS = {"hwt":{"name":"Rem_Blue_Fantasy_GT2_46mm.hwt","size":515454,"sha256":"F2B3E496CBDAA68E3E3DE9E6F4BF24CAB2929CBE90C1C2EE4B21789BB55BF37B","parts":["part-00.bin","part-01.bin","part-02.bin","part-03.bin","part-04.bin","part-05.bin","part-06.bin","part-07.bin"]},"preview":{"name":"preview.png","size":937817,"sha256":"121116F808D7A4B6BD9FD0F436D35D56EE1CED19DED2B89FBCA66FEAE63A5FED","parts":["preview-part-00.bin","preview-part-01.bin","preview-part-02.bin","preview-part-03.bin","preview-part-04.bin","preview-part-05.bin","preview-part-06.bin","preview-part-07.bin","preview-part-08.bin","preview-part-09.bin","preview-part-10.bin","preview-part-11.bin","preview-part-12.bin","preview-part-13.bin","preview-part-14.bin"]},"preview454":{"name":"preview_454.png","size":244891,"sha256":"054ED32913DD3FDAFF676B40C0AC48DCDBD21D9F45216B139ADCC1195230FF38","parts":["preview454-part-00.bin","preview454-part-01.bin","preview454-part-02.bin","preview454-part-03.bin"]}};
+const SPECS = {"hwt":{"name":"Rem_Blue_Fantasy_GT2_46mm.hwt","size":519825,"sha256":"687E8B8E08DCBED509ADF0F45CB448CF916223D6CFCA22D2409B21239E469D75","parts":["part-00.bin","part-01.bin","part-02.bin","part-03.bin","part-04.bin","part-05.bin","part-06.bin","part-07.bin"]},"preview":{"name":"preview.png","size":946654,"sha256":"8B64A8F2F90BA0BB80C6E580559E4608E63D765301CFC6D56AF96FAC9474BE95","parts":["preview-part-00.bin","preview-part-01.bin","preview-part-02.bin","preview-part-03.bin","preview-part-04.bin","preview-part-05.bin","preview-part-06.bin","preview-part-07.bin","preview-part-08.bin","preview-part-09.bin","preview-part-10.bin","preview-part-11.bin","preview-part-12.bin","preview-part-13.bin","preview-part-14.bin"]},"preview454":{"name":"preview_454.png","size":248525,"sha256":"F9DBF3F7EF65F62705E697CE1D52839B3A2737A08EE0DB6E1FC7D458A3B6B0DC","parts":["preview454-part-00.bin","preview454-part-01.bin","preview454-part-02.bin","preview454-part-03.bin"]}};
 const $ = (id) => document.getElementById(id);
 const hex = (buf) => [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('').toUpperCase();
 const CACHE_KEY = SPECS.hwt.sha256.slice(0, 12);
