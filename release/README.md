@@ -16,9 +16,9 @@
 
 | 文件 | 大小（字节） | SHA256（大写） | 说明 |
 | --- | ---: | --- | --- |
-| `Rem_Blue_Fantasy_GT2_46mm.hwt` | 515454 | `F2B3E496CBDAA68E3E3DE9E6F4BF24CAB2929CBE90C1C2EE4B21789BB55BF37B` | 表盘安装包，唯一需要安装到手机/手表的文件 |
-| `preview.png` | 937817 | `121116F808D7A4B6BD9FD0F436D35D56EE1CED19DED2B89FBCA66FEAE63A5FED` | 960×960 预览图（数字为示意值） |
-| `preview_454.png` | 244891 | `054ED32913DD3FDAFF676B40C0AC48DCDBD21D9F45216B139ADCC1195230FF38` | 454×454 实际尺寸预览图（数字为示意值） |
+| `Rem_Blue_Fantasy_GT2_46mm.hwt` | 519825 | `687E8B8E08DCBED509ADF0F45CB448CF916223D6CFCA22D2409B21239E469D75` | 表盘安装包，唯一需要安装到手机/手表的文件 |
+| `preview.png` | 946654 | `8B64A8F2F90BA0BB80C6E580559E4608E63D765301CFC6D56AF96FAC9474BE95` | 960×960 预览图（数字为示意值） |
+| `preview_454.png` | 248525 | `F9DBF3F7EF65F62705E697CE1D52839B3A2737A08EE0DB6E1FC7D458A3B6B0DC` | 454×454 实际尺寸预览图（数字为示意值） |
 
 ### 发布辅助文件
 
@@ -62,9 +62,9 @@
 安装前建议核对文件完整性。校验值与 `SHA256SUMS.txt` 一致，均使用大写十六进制：
 
 ```text
-F2B3E496CBDAA68E3E3DE9E6F4BF24CAB2929CBE90C1C2EE4B21789BB55BF37B  Rem_Blue_Fantasy_GT2_46mm.hwt
-121116F808D7A4B6BD9FD0F436D35D56EE1CED19DED2B89FBCA66FEAE63A5FED  preview.png
-054ED32913DD3FDAFF676B40C0AC48DCDBD21D9F45216B139ADCC1195230FF38  preview_454.png
+687E8B8E08DCBED509ADF0F45CB448CF916223D6CFCA22D2409B21239E469D75  Rem_Blue_Fantasy_GT2_46mm.hwt
+8B64A8F2F90BA0BB80C6E580559E4608E63D765301CFC6D56AF96FAC9474BE95  preview.png
+F9DBF3F7EF65F62705E697CE1D52839B3A2737A08EE0DB6E1FC7D458A3B6B0DC  preview_454.png
 ```
 
 ### 在 Android 上用 Termux 校验
@@ -79,7 +79,7 @@ sha256sum Rem_Blue_Fantasy_GT2_46mm.hwt
 sha256sum -c SHA256SUMS.txt
 ```
 
-`Rem_Blue_Fantasy_GT2_46mm.hwt` 的 SHA256 应为：`F2B3E496CBDAA68E3E3DE9E6F4BF24CAB2929CBE90C1C2EE4B21789BB55BF37B`。
+`Rem_Blue_Fantasy_GT2_46mm.hwt` 的 SHA256 应为：`687E8B8E08DCBED509ADF0F45CB448CF916223D6CFCA22D2409B21239E469D75`。
 
 ### 用手机校验工具校验
 
@@ -103,26 +103,26 @@ sha256sum Rem_Blue_Fantasy_GT2_46mm.hwt
 - **无 AOD**：未包含息屏常亮（Always-On Display）模式。
 - **尚未经过 GT2 46mm 真机验证**：当前仅在构建环境中完成了格式级检查（ZIP/CRC、华为二进制容器、图片编码、布局与值码、预览图等），未在 Android 手机与实体 GT2 46mm 上实际安装、显示或验证实时数据刷新。
 - **格式校验结果**：40 项通过（PASS）、2 项显式警告（WARN）、0 项失败（FAIL），结论为 `PASS_WITH_WARNINGS_FORMAT_ONLY`。两项警告分别是「未进行真机验证」与「天气数据依赖手机同步且未真机验证」。完整报告见 `docs/COMPATIBILITY_REPORT.md`（仓库内）与 `docs/verification.json`。
-- **预览数字为示意**：预览图中的时间、日期、步数、心率、电量、温度与天气图标均为渲染用示例值（例如 时间 15:51、日期 12/22、8264 步、心率 72 次/分、电量 78%），仅用于展示版式，不代表实际佩戴时的实时数据；实际显示由手表实时数据驱动（时间、日期、星期、步数、心率、电量、温度、天气图标及步数/心率进度弧均为动态值码）。
+- **预览数字为示意**：预览图中的时间、日期、步数、心率、电量、温度与天气图标均为渲染用示例值（例如 时间 03:51、日期 12/22、8264 步、心率 72 次/分、电量 78%），仅用于展示版式，不代表实际佩戴时的实时数据；实际显示由手表实时数据驱动（时间、日期、星期、步数、心率、电量、温度、天气图标及步数/心率进度弧均为动态值码）。
 - 表盘支持点击步数、心率、电量小组件跳转到手表对应应用（点击目标 `tapApp` 为 10 / 11 / 17，不是数据值码），实际跳转行为取决于手表固件且未真机验证。
 
 ## 发布状态
 
 - **已上传到 GitHub 仓库**，Android 手机浏览器下载页面（稳定 HTTPS）：
-  https://nonameallen.github.io/rem-blue-fantasy-gt2-46mm/download.html?v=F2B3E496
+  https://nonameallen.github.io/rem-blue-fantasy-gt2-46mm/download.html?v=687E8B8E
 - 说明：HWT 在仓库中拆分为 8 个 64KB 片段（`release/parts/`），下载页面会在手机浏览器中自动拼接并用 SHA-256 校验后保存为 `Rem_Blue_Fantasy_GT2_46mm.hwt`，无需手动拼接。
 - GitHub 仓库：https://github.com/NonameAllen/rem-blue-fantasy-gt2-46mm
 - 发布页面：https://github.com/NonameAllen/rem-blue-fantasy-gt2-46mm/releases/tag/v1.0.0
 - 发布元数据：https://raw.githubusercontent.com/NonameAllen/rem-blue-fantasy-gt2-46mm/main/release/manifest.json ；校验清单：https://raw.githubusercontent.com/NonameAllen/rem-blue-fantasy-gt2-46mm/main/release/SHA256SUMS.txt
-- 更新日期：2026-12-25T09:21:14.613Z
+- 更新日期：2026-12-25T09:58:28.225Z
 
 ## 构建与校验信息
 
 - 项目：Rem Crystal Reverie - Huawei Watch GT2 46mm watch face
 - 表盘标题：Rem Blue Fantasy（雷姆·蓝梦）
 - 发布版本：1.0.0
-- 构建时间（UTC）：2026-12-25T08:49:37.115Z
-- 表盘文件：`Rem_Blue_Fantasy_GT2_46mm.hwt`，515454 字节，SHA256 `F2B3E496CBDAA68E3E3DE9E6F4BF24CAB2929CBE90C1C2EE4B21789BB55BF37B`
+- 构建时间（UTC）：2026-12-25T09:54:24.787Z
+- 表盘文件：`Rem_Blue_Fantasy_GT2_46mm.hwt`，519825 字节，SHA256 `687E8B8E08DCBED509ADF0F45CB448CF916223D6CFCA22D2409B21239E469D75`
 - 校验结论：`PASS_WITH_WARNINGS_FORMAT_ONLY`（40 PASS / 2 WARN / 0 FAIL）
 - 硬件验证：未进行；天气支持：是（值码 4/53，依赖手机同步）；AOD：无
 
