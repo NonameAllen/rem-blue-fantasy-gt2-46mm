@@ -2,7 +2,7 @@
 
 版本 1.0.0 ｜ 适用设备：华为 Watch GT2 46mm（HWHD02，454×454 圆形屏） ｜ 表盘固件版本：2.5.1
 
-本目录是「Rem Blue Fantasy - Huawei Watch GT2 46mm watch face」的发布包（已上传到 GitHub 仓库）。表盘主文件为 `Rem_Blue_Fantasy_GT2_46mm.hwt`，面向华为 Watch GT2 46mm（HWHD02，454×454）制作；**尚未在本项目经过 GT2 46mm 真机验证**，安装前请阅读下文限制与校验说明。预览图仅用于展示效果。
+本目录是「Rem Blue Fantasy - Huawei Watch GT2 46mm watch face」的本地发布包。表盘主文件为 `Rem_Blue_Fantasy_GT2_46mm.hwt`，面向华为 Watch GT2 46mm（HWHD02，454×454）制作；**尚未在本项目经过 GT2 46mm 真机验证**，安装前请阅读下文限制与校验说明。预览图仅用于展示效果。
 
 ## 重要：不要解压或改名
 
@@ -16,9 +16,9 @@
 
 | 文件 | 大小（字节） | SHA256（大写） | 说明 |
 | --- | ---: | --- | --- |
-| `Rem_Blue_Fantasy_GT2_46mm.hwt` | 508431 | `232B1C85FF8BF805A3BAA0C519D48A8C287845DAEA95FB9A9524609D3E87AF38` | 表盘安装包，唯一需要安装到手机/手表的文件 |
-| `preview.png` | 932393 | `5AAE70BF717C0AE8F45503DDAA6412221138B03AFCAB76DECB46118DEB271A69` | 960×960 预览图（数字为示意值） |
-| `preview_454.png` | 242653 | `F080ADDA5C04B035533385ADC28D06421ED8F971EBC6450704E302BAB625C77D` | 454×454 实际尺寸预览图（数字为示意值） |
+| `Rem_Blue_Fantasy_GT2_46mm.hwt` | 542900 | `24518F26E3DA2511C083C353484EB58F920EB918AEA380509096D598691CA4CD` | 表盘安装包，唯一需要安装到手机/手表的文件 |
+| `preview.png` | 1004257 | `ABE73E7564102CAC78A2099834233E8AB779411EC85077631C5E6CDC8B6CF634` | 960×960 预览图（数字为示意值） |
+| `preview_454.png` | 261778 | `70842AAEBA2E3E95EB6D4EE301683EA1C3093B199FE5E88E92701FCE9C461231` | 454×454 实际尺寸预览图（数字为示意值） |
 
 ### 发布辅助文件
 
@@ -62,9 +62,9 @@
 安装前建议核对文件完整性。校验值与 `SHA256SUMS.txt` 一致，均使用大写十六进制：
 
 ```text
-232B1C85FF8BF805A3BAA0C519D48A8C287845DAEA95FB9A9524609D3E87AF38  Rem_Blue_Fantasy_GT2_46mm.hwt
-5AAE70BF717C0AE8F45503DDAA6412221138B03AFCAB76DECB46118DEB271A69  preview.png
-F080ADDA5C04B035533385ADC28D06421ED8F971EBC6450704E302BAB625C77D  preview_454.png
+24518F26E3DA2511C083C353484EB58F920EB918AEA380509096D598691CA4CD  Rem_Blue_Fantasy_GT2_46mm.hwt
+ABE73E7564102CAC78A2099834233E8AB779411EC85077631C5E6CDC8B6CF634  preview.png
+70842AAEBA2E3E95EB6D4EE301683EA1C3093B199FE5E88E92701FCE9C461231  preview_454.png
 ```
 
 ### 在 Android 上用 Termux 校验
@@ -79,7 +79,7 @@ sha256sum Rem_Blue_Fantasy_GT2_46mm.hwt
 sha256sum -c SHA256SUMS.txt
 ```
 
-`Rem_Blue_Fantasy_GT2_46mm.hwt` 的 SHA256 应为：`232B1C85FF8BF805A3BAA0C519D48A8C287845DAEA95FB9A9524609D3E87AF38`。
+`Rem_Blue_Fantasy_GT2_46mm.hwt` 的 SHA256 应为：`24518F26E3DA2511C083C353484EB58F920EB918AEA380509096D598691CA4CD`。
 
 ### 用手机校验工具校验
 
@@ -98,12 +98,12 @@ sha256sum Rem_Blue_Fantasy_GT2_46mm.hwt
 ## 功能与已知限制
 
 - **仅 GT2 46mm**：`HWHD02`，454×454 圆形屏；禁止用于 GT2 42mm（`HWHD01`，390×390）或其他分辨率，详见上文「适用设备与禁止事项」。
-- **最终布局**：顶部只保留“温度 / 居中电量 / 天气”信息行（无方框/胶囊）；中部为人物与左右步数/心率圆环（下方仅中文小字 `步数` / `心率`，无 `STEPS` / `BPM`）；底部依次为时间与日期/星期，均无方框。
-- **温度/天气为静态背景文字**：GT2 46mm 参考值码集中没有天气/温度字段，顶部 `18°C` / `多云` 是烘焙在背景中的固定文字；按用户要求界面不显示“示意”小字，但**不是实时天气、不会随天气变化**。同一行中间的电量仍为实时数据（值码 9）；底部中央为时间/日期，无装饰雪花。
+- **样例复刻布局**：顶部为日期与大号 `HH:MM`（无方框）；左侧为步数环（下方中文 `步数`），右侧为心率环（下方中文 `心率`）；左下为动态温度（值码 4）+ 静态 `℃` + 动态天气图标（值码 53）；右下为动态电量 `78%`。
+- **动态温度/天气**：已移除烘焙在背景中的 `18°C` / `多云` 静态文字。温度使用值码 4（2 位数字 + 负号图片 + 静态 `℃`），天气使用值码 53（11 张天气图标，容器 data_type 21）。天气数值依赖手机/华为运动健康把天气数据同步到手表；没有天气文字值码，因此只显示天气图标。月份使用 13 张图（索引 1–12），星期使用 8 张图（索引 1–7 = 周一至周日）；步数/心率圆弧的 center_point 为图片内坐标。
 - **无 AOD**：未包含息屏常亮（Always-On Display）模式。
 - **尚未经过 GT2 46mm 真机验证**：当前仅在构建环境中完成了格式级检查（ZIP/CRC、华为二进制容器、图片编码、布局与值码、预览图等），未在 Android 手机与实体 GT2 46mm 上实际安装、显示或验证实时数据刷新。
-- **格式校验结果**：40 项通过（PASS）、2 项显式警告（WARN）、0 项失败（FAIL），结论为 `PASS_WITH_WARNINGS_FORMAT_ONLY`。两项警告分别是「未进行真机验证」与「温度/天气为静态背景文字（非实时）」。完整报告见 `docs/COMPATIBILITY_REPORT.md`（仓库内）与 `docs/verification.json`。
-- **预览数字为示意**：预览图中的时间、日期、步数、心率、电量等数字均为渲染用示例值（例如 时间 15:51、日期 12/22、8264 步、心率 72 次/分、电量 78%），仅用于展示版式，不代表实际佩戴时的实时数据；实际显示由手表实时数据驱动（时间、日期、星期、步数、心率、电量及步数/心率进度弧均为动态值码）。顶部的 18°C / 多云 为静态背景文字，界面无“示意”小字，不会随真实天气变化。
+- **格式校验结果**：40 项通过（PASS）、2 项显式警告（WARN）、0 项失败（FAIL），结论为 `PASS_WITH_WARNINGS_FORMAT_ONLY`。两项警告分别是「未进行真机验证」与「天气数据依赖手机同步且未真机验证」。完整报告见 `docs/COMPATIBILITY_REPORT.md`（仓库内）与 `docs/verification.json`。
+- **预览数字为示意**：预览图中的时间、日期、步数、心率、电量、温度与天气图标均为渲染用示例值（例如 时间 15:51、日期 12/22、8264 步、心率 72 次/分、电量 78%），仅用于展示版式，不代表实际佩戴时的实时数据；实际显示由手表实时数据驱动（时间、日期、星期、步数、心率、电量、温度、天气图标及步数/心率进度弧均为动态值码）。
 - 表盘支持点击步数、心率、电量小组件跳转到手表对应应用（点击目标 `tapApp` 为 10 / 11 / 17，不是数据值码），实际跳转行为取决于手表固件且未真机验证。
 
 ## 发布状态
@@ -114,16 +114,16 @@ sha256sum Rem_Blue_Fantasy_GT2_46mm.hwt
 - GitHub 仓库：https://github.com/NonameAllen/rem-blue-fantasy-gt2-46mm
 - 发布页面：https://github.com/NonameAllen/rem-blue-fantasy-gt2-46mm/releases/tag/v1.0.0
 - 发布元数据：https://raw.githubusercontent.com/NonameAllen/rem-blue-fantasy-gt2-46mm/main/release/manifest.json ；校验清单：https://raw.githubusercontent.com/NonameAllen/rem-blue-fantasy-gt2-46mm/main/release/SHA256SUMS.txt
-- 更新日期：2026-12-24T11:43:45.108Z
+- 更新日期：2026-12-25T03:01:14.032Z
 
 ## 构建与校验信息
 
 - 项目：Rem Blue Fantasy - Huawei Watch GT2 46mm watch face
 - 表盘标题：Rem Blue Fantasy（雷姆·蓝梦）
 - 发布版本：1.0.0
-- 构建时间（UTC）：2026-12-24T11:14:49.738Z
-- 表盘文件：`Rem_Blue_Fantasy_GT2_46mm.hwt`，508431 字节，SHA256 `232B1C85FF8BF805A3BAA0C519D48A8C287845DAEA95FB9A9524609D3E87AF38`
+- 构建时间（UTC）：2026-12-25T02:53:09.113Z
+- 表盘文件：`Rem_Blue_Fantasy_GT2_46mm.hwt`，542900 字节，SHA256 `24518F26E3DA2511C083C353484EB58F920EB918AEA380509096D598691CA4CD`
 - 校验结论：`PASS_WITH_WARNINGS_FORMAT_ONLY`（40 PASS / 2 WARN / 0 FAIL）
-- 硬件验证：未进行；天气支持：否；AOD：无
+- 硬件验证：未进行；天气支持：是（值码 4/53，依赖手机同步）；AOD：无
 
 生成时间以 `manifest.json` 中的 `built_at`（来自 `docs/build-metadata.json`）为准；本发布包内容由 `scripts/make-release.js` 确定性生成。
