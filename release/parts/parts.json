@@ -1,7 +1,7 @@
 {
   "file": "Rem_Blue_Fantasy_GT2_46mm.hwt",
-  "size": 542900,
-  "sha256": "24518F26E3DA2511C083C353484EB58F920EB918AEA380509096D598691CA4CD",
+  "size": 510522,
+  "sha256": "770DAFFCA0EE91C849C21BB22E56B967E0676FC4551C293C19D38A2CA8306403",
   "chunkSize": 65536,
   "parts": [
     "part-00.bin",
@@ -11,13 +11,12 @@
     "part-04.bin",
     "part-05.bin",
     "part-06.bin",
-    "part-07.bin",
-    "part-08.bin"
+    "part-07.bin"
   ],
   "preview": {
     "name": "preview.png",
-    "size": 1004257,
-    "sha256": "ABE73E7564102CAC78A2099834233E8AB779411EC85077631C5E6CDC8B6CF634",
+    "size": 932693,
+    "sha256": "0B0A18DE6D0D6332CD48B57C72FF278203CF64D30943222BB6A7934B487B173E",
     "parts": [
       "preview-part-00.bin",
       "preview-part-01.bin",
@@ -33,14 +32,13 @@
       "preview-part-11.bin",
       "preview-part-12.bin",
       "preview-part-13.bin",
-      "preview-part-14.bin",
-      "preview-part-15.bin"
+      "preview-part-14.bin"
     ]
   },
   "preview454": {
     "name": "preview_454.png",
-    "size": 261778,
-    "sha256": "70842AAEBA2E3E95EB6D4EE301683EA1C3093B199FE5E88E92701FCE9C461231",
+    "size": 243045,
+    "sha256": "21325992380627757735C39D75A9CB7D5E2C150DAF7002F19FE88498888B5138",
     "parts": [
       "preview454-part-00.bin",
       "preview454-part-01.bin",
