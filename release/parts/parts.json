@@ -1,7 +1,7 @@
 {
   "file": "Rem_Blue_Fantasy_GT2_46mm.hwt",
-  "size": 515113,
-  "sha256": "E260B8D1335EF4FE500842090367A903D6945466FFA79E92B7C5E28FF18CEC13",
+  "size": 515632,
+  "sha256": "EE75787C43C013ADEA292C64AEBDAB4625D0D4CE7D3D61C404765789581EBEE8",
   "chunkSize": 65536,
   "parts": [
     "part-00.bin",
@@ -15,8 +15,8 @@
   ],
   "preview": {
     "name": "preview.png",
-    "size": 937177,
-    "sha256": "7EDF5EC3CCAB33AF734A628B1164FD5A93CE9A635FD52AB59DFC8E81071490DD",
+    "size": 938055,
+    "sha256": "C21F514DE16AE3E1BB4E7F10A80AE938D65F38699DB82149407E3139610331F1",
     "parts": [
       "preview-part-00.bin",
       "preview-part-01.bin",
@@ -37,8 +37,8 @@
   },
   "preview454": {
     "name": "preview_454.png",
-    "size": 244546,
-    "sha256": "E18A98E4147FBC558193A9E07A567AD0C3D8E4DE7B058C42C5C24F042232B730",
+    "size": 244781,
+    "sha256": "2A86254C7B78976D53A4DCC673D8154A7760B45B34AB3EE8A0E84F3D1C293528",
     "parts": [
       "preview454-part-00.bin",
       "preview454-part-01.bin",
