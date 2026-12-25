@@ -2,7 +2,7 @@
 
 版本 1.0.0 ｜ 适用设备：华为 Watch GT2 46mm（HWHD02，454×454 圆形屏） ｜ 表盘固件版本：2.5.1
 
-本目录是「Rem Blue Fantasy - Huawei Watch GT2 46mm watch face」的本地发布包。表盘主文件为 `Rem_Blue_Fantasy_GT2_46mm.hwt`，面向华为 Watch GT2 46mm（HWHD02，454×454）制作；**尚未在本项目经过 GT2 46mm 真机验证**，安装前请阅读下文限制与校验说明。预览图仅用于展示效果。
+本目录是「Rem Crystal Reverie - Huawei Watch GT2 46mm watch face」的本地发布包。表盘主文件为 `Rem_Blue_Fantasy_GT2_46mm.hwt`，面向华为 Watch GT2 46mm（HWHD02，454×454）制作；**尚未在本项目经过 GT2 46mm 真机验证**，安装前请阅读下文限制与校验说明。预览图仅用于展示效果。
 
 ## 重要：不要解压或改名
 
@@ -16,9 +16,9 @@
 
 | 文件 | 大小（字节） | SHA256（大写） | 说明 |
 | --- | ---: | --- | --- |
-| `Rem_Blue_Fantasy_GT2_46mm.hwt` | 542900 | `24518F26E3DA2511C083C353484EB58F920EB918AEA380509096D598691CA4CD` | 表盘安装包，唯一需要安装到手机/手表的文件 |
-| `preview.png` | 1004257 | `ABE73E7564102CAC78A2099834233E8AB779411EC85077631C5E6CDC8B6CF634` | 960×960 预览图（数字为示意值） |
-| `preview_454.png` | 261778 | `70842AAEBA2E3E95EB6D4EE301683EA1C3093B199FE5E88E92701FCE9C461231` | 454×454 实际尺寸预览图（数字为示意值） |
+| `Rem_Blue_Fantasy_GT2_46mm.hwt` | 510522 | `770DAFFCA0EE91C849C21BB22E56B967E0676FC4551C293C19D38A2CA8306403` | 表盘安装包，唯一需要安装到手机/手表的文件 |
+| `preview.png` | 932693 | `0B0A18DE6D0D6332CD48B57C72FF278203CF64D30943222BB6A7934B487B173E` | 960×960 预览图（数字为示意值） |
+| `preview_454.png` | 243045 | `21325992380627757735C39D75A9CB7D5E2C150DAF7002F19FE88498888B5138` | 454×454 实际尺寸预览图（数字为示意值） |
 
 ### 发布辅助文件
 
@@ -62,9 +62,9 @@
 安装前建议核对文件完整性。校验值与 `SHA256SUMS.txt` 一致，均使用大写十六进制：
 
 ```text
-24518F26E3DA2511C083C353484EB58F920EB918AEA380509096D598691CA4CD  Rem_Blue_Fantasy_GT2_46mm.hwt
-ABE73E7564102CAC78A2099834233E8AB779411EC85077631C5E6CDC8B6CF634  preview.png
-70842AAEBA2E3E95EB6D4EE301683EA1C3093B199FE5E88E92701FCE9C461231  preview_454.png
+770DAFFCA0EE91C849C21BB22E56B967E0676FC4551C293C19D38A2CA8306403  Rem_Blue_Fantasy_GT2_46mm.hwt
+0B0A18DE6D0D6332CD48B57C72FF278203CF64D30943222BB6A7934B487B173E  preview.png
+21325992380627757735C39D75A9CB7D5E2C150DAF7002F19FE88498888B5138  preview_454.png
 ```
 
 ### 在 Android 上用 Termux 校验
@@ -79,7 +79,7 @@ sha256sum Rem_Blue_Fantasy_GT2_46mm.hwt
 sha256sum -c SHA256SUMS.txt
 ```
 
-`Rem_Blue_Fantasy_GT2_46mm.hwt` 的 SHA256 应为：`24518F26E3DA2511C083C353484EB58F920EB918AEA380509096D598691CA4CD`。
+`Rem_Blue_Fantasy_GT2_46mm.hwt` 的 SHA256 应为：`770DAFFCA0EE91C849C21BB22E56B967E0676FC4551C293C19D38A2CA8306403`。
 
 ### 用手机校验工具校验
 
@@ -98,7 +98,7 @@ sha256sum Rem_Blue_Fantasy_GT2_46mm.hwt
 ## 功能与已知限制
 
 - **仅 GT2 46mm**：`HWHD02`，454×454 圆形屏；禁止用于 GT2 42mm（`HWHD01`，390×390）或其他分辨率，详见上文「适用设备与禁止事项」。
-- **样例复刻布局**：顶部为日期与大号 `HH:MM`（无方框）；左侧为步数环（下方中文 `步数`），右侧为心率环（下方中文 `心率`）；左下为动态温度（值码 4）+ 静态 `℃` + 动态天气图标（值码 53）；右下为动态电量 `78%`。
+- **最终布局（2026-12-24 晚间版 + 修复）**：顶部为动态温度（值码 4，左）+ 居中动态电量（值码 9）+ 动态天气图标（值码 53，右）；中部为人物与左右步数/心率圆环（下方中文 `步数` / `心率`）；底部为时间与日期/星期；全部无方框。
 - **动态温度/天气**：已移除烘焙在背景中的 `18°C` / `多云` 静态文字。温度使用值码 4（2 位数字 + 负号图片 + 静态 `℃`），天气使用值码 53（11 张天气图标，容器 data_type 21）。天气数值依赖手机/华为运动健康把天气数据同步到手表；没有天气文字值码，因此只显示天气图标。月份使用 13 张图（索引 1–12），星期使用 8 张图（索引 1–7 = 周一至周日）；步数/心率圆弧的 center_point 为图片内坐标。
 - **无 AOD**：未包含息屏常亮（Always-On Display）模式。
 - **尚未经过 GT2 46mm 真机验证**：当前仅在构建环境中完成了格式级检查（ZIP/CRC、华为二进制容器、图片编码、布局与值码、预览图等），未在 Android 手机与实体 GT2 46mm 上实际安装、显示或验证实时数据刷新。
@@ -114,15 +114,15 @@ sha256sum Rem_Blue_Fantasy_GT2_46mm.hwt
 - GitHub 仓库：https://github.com/NonameAllen/rem-blue-fantasy-gt2-46mm
 - 发布页面：https://github.com/NonameAllen/rem-blue-fantasy-gt2-46mm/releases/tag/v1.0.0
 - 发布元数据：https://raw.githubusercontent.com/NonameAllen/rem-blue-fantasy-gt2-46mm/main/release/manifest.json ；校验清单：https://raw.githubusercontent.com/NonameAllen/rem-blue-fantasy-gt2-46mm/main/release/SHA256SUMS.txt
-- 更新日期：2026-12-25T03:01:14.032Z
+- 更新日期：2026-12-25T07:12:41.105Z
 
 ## 构建与校验信息
 
-- 项目：Rem Blue Fantasy - Huawei Watch GT2 46mm watch face
+- 项目：Rem Crystal Reverie - Huawei Watch GT2 46mm watch face
 - 表盘标题：Rem Blue Fantasy（雷姆·蓝梦）
 - 发布版本：1.0.0
-- 构建时间（UTC）：2026-12-25T02:53:09.113Z
-- 表盘文件：`Rem_Blue_Fantasy_GT2_46mm.hwt`，542900 字节，SHA256 `24518F26E3DA2511C083C353484EB58F920EB918AEA380509096D598691CA4CD`
+- 构建时间（UTC）：2026-12-25T07:10:14.693Z
+- 表盘文件：`Rem_Blue_Fantasy_GT2_46mm.hwt`，510522 字节，SHA256 `770DAFFCA0EE91C849C21BB22E56B967E0676FC4551C293C19D38A2CA8306403`
 - 校验结论：`PASS_WITH_WARNINGS_FORMAT_ONLY`（40 PASS / 2 WARN / 0 FAIL）
 - 硬件验证：未进行；天气支持：是（值码 4/53，依赖手机同步）；AOD：无
 
