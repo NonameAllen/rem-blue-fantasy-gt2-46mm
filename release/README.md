@@ -109,12 +109,12 @@ sha256sum Rem_Blue_Fantasy_GT2_46mm.hwt
 ## 发布状态
 
 - **已上传到 GitHub 仓库**，Android 手机浏览器下载页面（稳定 HTTPS）：
-  https://nonameallen.github.io/rem-blue-fantasy-gt2-46mm/download.html
+  https://nonameallen.github.io/rem-blue-fantasy-gt2-46mm/download.html?v=F2B3E496
 - 说明：HWT 在仓库中拆分为 8 个 64KB 片段（`release/parts/`），下载页面会在手机浏览器中自动拼接并用 SHA-256 校验后保存为 `Rem_Blue_Fantasy_GT2_46mm.hwt`，无需手动拼接。
 - GitHub 仓库：https://github.com/NonameAllen/rem-blue-fantasy-gt2-46mm
 - 发布页面：https://github.com/NonameAllen/rem-blue-fantasy-gt2-46mm/releases/tag/v1.0.0
 - 发布元数据：https://raw.githubusercontent.com/NonameAllen/rem-blue-fantasy-gt2-46mm/main/release/manifest.json ；校验清单：https://raw.githubusercontent.com/NonameAllen/rem-blue-fantasy-gt2-46mm/main/release/SHA256SUMS.txt
-- 更新日期：2026-12-25T08:50:35.237Z
+- 更新日期：2026-12-25T09:21:14.613Z
 
 ## 构建与校验信息
 
