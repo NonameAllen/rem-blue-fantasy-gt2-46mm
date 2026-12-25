@@ -20,39 +20,39 @@
   },
   "artifact": {
     "name": "Rem_Blue_Fantasy_GT2_46mm.hwt",
-    "size": 508431,
-    "sha256": "232B1C85FF8BF805A3BAA0C519D48A8C287845DAEA95FB9A9524609D3E87AF38"
+    "size": 542900,
+    "sha256": "24518F26E3DA2511C083C353484EB58F920EB918AEA380509096D598691CA4CD"
   },
   "preview": {
     "name": "preview.png",
-    "size": 932393,
-    "sha256": "5AAE70BF717C0AE8F45503DDAA6412221138B03AFCAB76DECB46118DEB271A69",
+    "size": 1004257,
+    "sha256": "ABE73E7564102CAC78A2099834233E8AB779411EC85077631C5E6CDC8B6CF634",
     "width": 960,
     "height": 960
   },
   "files": [
     {
       "name": "Rem_Blue_Fantasy_GT2_46mm.hwt",
-      "size": 508431,
-      "sha256": "232B1C85FF8BF805A3BAA0C519D48A8C287845DAEA95FB9A9524609D3E87AF38",
+      "size": 542900,
+      "sha256": "24518F26E3DA2511C083C353484EB58F920EB918AEA380509096D598691CA4CD",
       "download_url": "https://nonameallen.github.io/rem-blue-fantasy-gt2-46mm/download.html"
     },
     {
       "name": "preview.png",
-      "size": 932393,
-      "sha256": "5AAE70BF717C0AE8F45503DDAA6412221138B03AFCAB76DECB46118DEB271A69",
+      "size": 1004257,
+      "sha256": "ABE73E7564102CAC78A2099834233E8AB779411EC85077631C5E6CDC8B6CF634",
       "download_url": "https://nonameallen.github.io/rem-blue-fantasy-gt2-46mm/download.html#preview"
     },
     {
       "name": "preview_454.png",
-      "size": 242653,
-      "sha256": "F080ADDA5C04B035533385ADC28D06421ED8F971EBC6450704E302BAB625C77D",
+      "size": 261778,
+      "sha256": "70842AAEBA2E3E95EB6D4EE301683EA1C3093B199FE5E88E92701FCE9C461231",
       "download_url": "https://nonameallen.github.io/rem-blue-fantasy-gt2-46mm/download.html#preview"
     },
     {
       "name": "README.md",
-      "size": 9523,
-      "sha256": "93F73BA2F80F34EECED826FD7F6B0E395981AD59591DF957F13B468E185005E6",
+      "size": 9633,
+      "sha256": "82661853A99CF98A9408E3CD039AEC36331D7FF845291C5F233A7A349C33E4AE",
       "download_url": "https://raw.githubusercontent.com/NonameAllen/rem-blue-fantasy-gt2-46mm/main/release/README.md"
     }
   ],
@@ -62,9 +62,9 @@
   "publish_status": "published_github_repository",
   "sha256sums_file": "SHA256SUMS.txt",
   "hardware_validated": false,
-  "weather_supported": false,
+  "weather_supported": true,
   "aod_included": false,
-  "built_at": "2026-12-24T11:14:49.738Z",
+  "built_at": "2026-12-25T02:53:09.113Z",
   "verification": {
     "result": "PASS_WITH_WARNINGS_FORMAT_ONLY",
     "passed": 40,
@@ -79,10 +79,10 @@
     ],
     "note": "未上传，无云端凭据；运行脚本后才会产生稳定 HTTPS 地址"
   },
-  "published_at": "2026-12-24T11:43:45.110Z",
   "repository_url": "https://github.com/NonameAllen/rem-blue-fantasy-gt2-46mm",
   "download_page_url": "https://nonameallen.github.io/rem-blue-fantasy-gt2-46mm/download.html",
   "repository_download_url": "https://nonameallen.github.io/rem-blue-fantasy-gt2-46mm/download.html",
+  "published_at": "2026-12-25T03:01:14.034Z",
   "hwt_storage": {
     "mode": "browser_assembled_chunks",
     "parts_dir": "release/parts/",
@@ -94,11 +94,12 @@
       "part-04.bin",
       "part-05.bin",
       "part-06.bin",
-      "part-07.bin"
+      "part-07.bin",
+      "part-08.bin"
     ],
     "chunk_size": 65536,
-    "total_size": 508431,
-    "sha256": "232B1C85FF8BF805A3BAA0C519D48A8C287845DAEA95FB9A9524609D3E87AF38",
+    "total_size": 542900,
+    "sha256": "24518F26E3DA2511C083C353484EB58F920EB918AEA380509096D598691CA4CD",
     "note": "Network proxy limits single upload bodies; the download page fetches these chunks and assembles/verifies the HWT in the browser."
   }
 }
